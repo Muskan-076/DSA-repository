@@ -222,6 +222,7 @@ Author - MUSKAN SHAH(gutpa).
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Muskan-076/DSA-repository/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Muskan-076/DSA-repository/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/Muskan-076/DSA-repository/tree/main/3731-find-missing-elements/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Muskan-076/DSA-repository/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Muskan-076/DSA-repository/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Muskan-076/DSA-repository/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Muskan-076/DSA-repository/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -764,6 +765,7 @@ Author - MUSKAN SHAH(gutpa).
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Muskan-076/DSA-repository/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Muskan-076/DSA-repository/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/Muskan-076/DSA-repository/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Muskan-076/DSA-repository/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/Muskan-076/DSA-repository/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
