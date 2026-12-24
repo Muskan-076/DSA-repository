@@ -573,6 +573,7 @@ Author - MUSKAN SHAH(gutpa).
 | [0062-unique-paths](https://github.com/Muskan-076/DSA-repository/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Muskan-076/DSA-repository/tree/main/0070-climbing-stairs/) | Easy |
 | [0089-gray-code](https://github.com/Muskan-076/DSA-repository/tree/main/0089-gray-code/) | Medium |
+| [0319-bulb-switcher](https://github.com/Muskan-076/DSA-repository/tree/main/0319-bulb-switcher/) | Medium |
 | [0486-predict-the-winner](https://github.com/Muskan-076/DSA-repository/tree/main/0486-predict-the-winner/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/Muskan-076/DSA-repository/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0836-rectangle-overlap](https://github.com/Muskan-076/DSA-repository/tree/main/0836-rectangle-overlap/) | Easy |
@@ -969,4 +970,8 @@ Author - MUSKAN SHAH(gutpa).
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/Muskan-076/DSA-repository/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Muskan-076/DSA-repository/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
